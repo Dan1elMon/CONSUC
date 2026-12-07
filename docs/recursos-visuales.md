@@ -39,6 +39,34 @@ Por solicitud del usuario, se generaron con la herramienta integrada `image_gen.
 
 Tras el ajuste posterior solicitado por el usuario, Transporte queda con cuatro tarjetas: Transporte de personal (bus blanco), Transporte de carga (camión), Soporte logístico (Hilux blanca) y Servicio de almacenamiento. Personal y carga se presentan por separado; Soporte logístico menciona vehículos homologados y acreditados. La cifra total del catálogo es de 30 subservicios. Las imágenes generadas se conservan aunque alguna no se utilice en esta versión.
 
+## Sustitución selectiva de imágenes · 2 de diciembre de 2026
+
+Por solicitud del usuario, se revisaron exclusivamente Mantenimiento, Trabajos eléctricos, Servicios misceláneos y Construcción y reparación. Se generaron 11 imágenes con la herramienta integrada `image_gen.imagegen` para sustituir 12 asignaciones cuyo contenido no representaba el subservicio. Solo cambian `image` y `alt` de las tarjetas indicadas; los títulos, descripciones, orden y contactos permanecen iguales.
+
+| Categoría | Subservicio | Nuevo archivo en `src/assets/references/` |
+| --- | --- | --- |
+| Mantenimiento | Equipos mecánicos | `equipos-mecanicos-generada.png` |
+| Trabajos eléctricos | Obras eléctricas; Instalaciones eléctricas industriales | `instalaciones-electricas-generada.png` |
+| Trabajos eléctricos | Puesta a tierra | `puesta-tierra-generada.png` |
+| Trabajos eléctricos | Cableados mineros | `cableados-mineros-generada.png` |
+| Servicios misceláneos | Trabajos variados y otros | `trabajos-varios-generada.png` |
+| Servicios misceláneos | Obras civiles menores | `obras-civiles-menores-generada.png` |
+| Servicios misceláneos | Techos parabólicos | `techos-parabolicos-generada.png` |
+| Servicios misceláneos | Control de polvo | `control-polvo-generada.png` |
+| Servicios misceláneos | Soporte con pañoles | `soporte-panoles-generada.png` |
+| Servicios misceláneos | Soporte con vigías | `soporte-vigias-generada.png` |
+| Construcción y reparación | Módulos de albergue tipo iglú | `modulos-albergue-generada.png` |
+
+Se conservan las imágenes de Estructuras metálicas, Pruebas de continuidad, Tableros eléctricos, Sistemas de iluminación, Reparaciones menores, Pintura y acabados, Excavaciones y movimiento de tierras, Señalización de seguridad, Almacenes y suministros, Drywall, Baldosas y Parquet, que ya ilustran su servicio. Ingeniería, Transporte, Nosotros y Galería no cambian. Los archivos originales tampoco se sobrescriben.
+
+Las nuevas imágenes son ilustraciones generadas, no fotografías de trabajos ejecutados ni evidencia de certificaciones. No se añaden etiquetas referenciales a la interfaz, conforme a la instrucción previa del usuario. Los prompts completos, motivos de sustitución y rutas de los archivos están en [imagenes-servicios-generadas.json](imagenes-servicios-generadas.json). Astro genera sus derivados optimizados para publicación.
+
+
+## Revisión de realismo · 7 de diciembre de 2026
+
+Por solicitud del usuario, se regeneraron las mismas 11 imágenes de servicios con la herramienta integrada `image_gen.imagegen`, manteniendo las 12 asignaciones de tarjetas. Se eligió un estilo de fotografía industrial documental, con luz disponible, colores sobrios, materiales usados y escenas de trabajo menos posadas. Se revisaron individualmente las imágenes y se actualizaron los textos alternativos que describían varios técnicos o una entrega de herramientas cuando la nueva escena muestra una sola persona organizando o revisando equipos. Los textos comerciales, el orden y las imágenes coincidentes se conservan.
+
+Los archivos finales permanecen en las rutas de la tabla anterior. El manifiesto registra la fecha, el prompt final, su versión anterior y el SHA-256 de cada archivo. Estas imágenes siguen siendo generadas y no se atribuyen a proyectos, instalaciones o personal reales de CONSUC.
 
 ## Clientes · 22 de noviembre de 2026
 

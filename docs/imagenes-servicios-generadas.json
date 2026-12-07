@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-02",
+  "tool": "image_gen.imagegen (built-in)",
+  "scope": [
+    "Mantenimiento",
+    "Trabajos eléctricos",
+    "Servicios misceláneos",
+    "Construcción y reparación"
+  ],
+  "images": [
+    {
+      "categoryId": "fabrication",
+      "subservices": [
+        "Equipos mecánicos"
+      ],
+      "asset": "src/assets/references/equipos-mecanicos-generada.png",
+      "alt": "Transportador de banda, tolva y estructura de equipos mecánicos industriales",
+      "reason": "La foto anterior muestra componentes de una máquina y no el conjunto de transporte y almacenamiento descrito.",
+      "prompt": "Use case: photorealistic-natural. Create one authentic-looking editorial industrial photograph, landscape 3:2, for a Peruvian industrial services website. Observational working-site photography, restrained natural colors, ordinary overcast daylight or available workshop light, slight photographic grain, believable scale and perspective. The place must feel used: modest scuffs, dust, uneven surfaces and practical installations, without neglect or unsafe conditions. Avoid polished catalog perfection, CGI, plastic skin, HDR, golden cinematic lighting, excessive sharpness, symmetrical staging, smiling models or cloned objects. If people are necessary use a single technician seen naturally from side or back with plausible anatomy, proper helmet, glasses, gloves and boots. Center the key subject for a 16:9 crop. No logos, slogans, watermarks, legible labels, company branding or fabricated certifications. No collage. Illustrative image, not evidence of a specific company's completed work. Subject: A medium-sized steel belt conveyor and rectangular receiving hopper during workshop assembly. Side three-quarter view from ordinary standing height, grey steel beams, rollers, rubber belt and yellow mesh guards enclosing the drive. Real bolted joints and weld marks, a practical fabrication shed with used concrete floor. Main subject equipment, no people. Avoid shiny enormous sci-fi machinery.",
+      "transparent_background": false,
+      "replaces": [
+        {
+          "subservice": "Equipos mecánicos",
+          "image": "cableado.jpg",
+          "alt": "Componentes de un equipo mecánico industrial"
+        }
+      ],
+      "previousGenerations": [
+        {
+          "date": "2026-12-02",
+          "prompt": "Use case: photorealistic-natural. Asset: a single landscape 3:2 commercial illustration for an industrial services website in Peru. Photorealistic professional industrial photography, natural light, believable materials, realistic proportions, practical safe working conditions. Frame the essential subject in the center with margins so a centered 16:9 crop keeps the activity visible. Workers, if present, wear appropriate hard hats, safety glasses, protective clothing and boots; electrical tasks are performed on isolated de-energized equipment, no arcs or exposed live work. No company logos, brand names, promotional text, captions, watermark, fake certification badges or collages. This is an illustrative scene, not documentary evidence of a company's projects. Subject: a fabricated industrial belt conveyor assembly with steel support frames, guarded drive motor, rollers and a material receiving hopper in a clean metal fabrication workshop. Clearly show mechanical material-handling equipment, structural steel fabrication and assembly; no workers necessary. The conveyor, hopper and guards are the main subject, not electrical wiring or a compressor."
+        }
+      ],
+      "generatedOn": "2026-12-07",
+      "sha256": "9e60d8ec8e2c961d6e9c408dd869a730acd7e45cb8b447234d63d07e09eb4175"
+    },
+    {
+      "categoryId": "electrical",
+      "subservices": [
+        "Obras eléctricas",
+        "Instalaciones eléctricas industriales"
+      ],
+      "asset": "src/assets/references/instalaciones-electricas-generada.png",
+      "alt": "Técnico revisando bandejas portacables y canalizaciones junto a un tablero industrial cerrado",
+      "reason": "La imagen de componentes de una máquina no muestra obras ni canalizaciones eléctricas.",
+      "prompt": "Use case: photorealistic-natural. Create one authentic-looking editorial industrial photograph, landscape 3:2, for a Peruvian industrial services website. Observational working-site photography, restrained natural colors, ordinary overcast daylight or available workshop light, slight photographic grain, believable scale and perspective. The place must feel used: modest scuffs, dust, uneven surfaces and practical installations, without neglect or unsafe conditions. Avoid polished catalog perfection, CGI, plastic skin, HDR, golden cinematic lighting, excessive sharpness, symmetrical staging, smiling models or cloned objects. If people are necessary use a single technician seen naturally from side or back with plausible anatomy, proper helmet, glasses, gloves and boots. Center the key subject for a 16:9 crop. No logos, slogans, watermarks, legible labels, company branding or fabricated certifications. No collage. Illustrative image, not evidence of a specific company's completed work. Subject: One electrician from side/back on the floor beside an accessible wall-mounted galvanized cable tray and steel conduits in a utilitarian industrial building. He inspects a small section of routing at chest height. Tray has realistic cable bundles with consistent paths, a closed grey cabinet nearby. De-energized installation with all cabinet covers closed. No work at height or exposed live wiring. Candid wide contextual shot, technician not posing.",
+      "transparent_background": false,
+      "replaces": [
+        {
+          "subservice": "Obras eléctricas",
+          "image": "cableado.jpg",
+          "alt": "Cableado y componentes de una máquina industrial"
+        },
+        {
+          "subservice": "Instalaciones eléctricas industriales",
+          "image": "cableado.jpg",
+          "alt": "Cableado y componentes de una máquina industrial"
+        }
+      ],
+      "previousGenerations": [
+        {
+          "date": "2026-12-02",
+          "prompt": "Use case: photorealistic-natural. Asset: a single landscape 3:2 commercial illustration for an industrial services website in Peru. Photorealistic professional industrial photography, natural light, believable materials, realistic proportions, practical safe working conditions. Frame the essential subject in the center with margins so a centered 16:9 crop keeps the activity visible. Workers, if present, wear appropriate hard hats, safety glasses, protective clothing and boots; electrical tasks are performed on isolated de-energized equipment, no arcs or exposed live work. No company logos, brand names, promotional text, captions, watermark, fake certification badges or collages. This is an illustrative scene, not documentary evidence of a company's projects. Subject: two qualified electrical technicians installing galvanized cable trays and conduit along the wall of an industrial facility under construction, with neatly arranged insulated power cables, junction boxes and a closed distribution enclosure. Work is de-energized. Use a low stable work platform, not an unsafe ladder. Show the cable routing installation itself clearly as the main activity. No wire spaghetti, no exposed live terminals."
+        }
+      ],
+      "generatedOn": "2026-12-07",
+      "sha256": "3c4f12cb0ecc94e714646883227643c312054be45bb2b6191fb11561088d94b6"
+    },
+    {
+      "categoryId": "electrical",
+      "subservices": [
+        "Puesta a tierra"
+      ],
+      "asset": "src/assets/references/puesta-tierra-generada.png",
+      "alt": "Instalación de una varilla de puesta a tierra con conductor de cobre y caja de inspección",
+      "reason": "La excavadora anterior no muestra un sistema de puesta a tierra.",
+      "prompt": "Use case: photorealistic-natural. Create one authentic-looking editorial industrial photograph, landscape 3:2, for a Peruvian industrial services website. Observational working-site photography, restrained natural colors, ordinary overcast daylight or available workshop light, slight photographic grain, believable scale and perspective. The place must feel used: modest scuffs, dust, uneven surfaces and practical installations, without neglect or unsafe conditions. Avoid polished catalog perfection, CGI, plastic skin, HDR, golden cinematic lighting, excessive sharpness, symmetrical staging, smiling models or cloned objects. If people are necessary use a single technician seen naturally from side or back with plausible anatomy, proper helmet, glasses, gloves and boots. Center the key subject for a 16:9 crop. No logos, slogans, watermarks, legible labels, company branding or fabricated certifications. No collage. Illustrative image, not evidence of a specific company's completed work. Subject: Close practical field photograph of a technician's gloved hands checking the mechanically clamped connection between a single thick bare copper conductor and copper earth rod inside a small square concrete inspection pit at ground level. Dusty gravel surroundings, real weathered concrete, copper has subdued oxidation. Rod and clamp clearly visible. No multiple fantasy fittings, no energized equipment, no glamorous portrait.",
+      "transparent_background": false,
+      "replaces": [
+        {
+          "subservice": "Puesta a tierra",
+          "image": "excavaciones.jpg",
+          "alt": "Excavadora trabajando en una obra"
+        }
+      ],
+      "previousGenerations": [
+        {
+          "date": "2026-12-02",
+          "prompt": "Use case: photorealistic-natural. Asset: a single landscape 3:2 commercial illustration for an industrial services website in Peru. Photorealistic professional industrial photography, natural light, believable materials, realistic proportions, practical safe working conditions. Frame the essential subject in the center with margins so a centered 16:9 crop keeps the activity visible. Workers, if present, wear appropriate hard hats, safety glasses, protective clothing and boots; electrical tasks are performed on isolated de-energized equipment, no arcs or exposed live work. No company logos, brand names, promotional text, captions, watermark, fake certification badges or collages. This is an illustrative scene, not documentary evidence of a company's projects. Subject: close-to-medium ground-level view of a practical electrical grounding installation at an industrial site. A copper grounding rod connection with a proper clamp to a thick bare copper conductor is clearly visible inside an open rectangular inspection box; the conductor routes through a shallow earth trench toward the facility. A gloved technician checks the secure rod clamp. The copper connection and inspection pit are the central focal point. No excavator as the main subject, no lightning, no energized work, no misleading schematic."
+        }
+      ],
+      "generatedOn": "2026-12-07",
+      "sha256": "3a0f5209cd24c90761fecc821ca35933178f5d76a9c2087685bb76c2bafa4bbf"
+    },
+    {
+      "categoryId": "electrical",
+      "subservices": [
+        "Cableados mineros"
+      ],
+      "asset": "src/assets/references/cableados-mineros-generada.png",
+      "alt": "Técnico revisando un cable eléctrico minero desenergizado y su acople",
+      "reason": "La máquina de la imagen anterior no representa mantenimiento de cableado minero.",
+      "prompt": "Use case: photorealistic-natural. Create one authentic-looking editorial industrial photograph, landscape 3:2, for a Peruvian industrial services website. Observational working-site photography, restrained natural colors, ordinary overcast daylight or available workshop light, slight photographic grain, believable scale and perspective. The place must feel used: modest scuffs, dust, uneven surfaces and practical installations, without neglect or unsafe conditions. Avoid polished catalog perfection, CGI, plastic skin, HDR, golden cinematic lighting, excessive sharpness, symmetrical staging, smiling models or cloned objects. If people are necessary use a single technician seen naturally from side or back with plausible anatomy, proper helmet, glasses, gloves and boots. Center the key subject for a 16:9 crop. No logos, slogans, watermarks, legible labels, company branding or fabricated certifications. No collage. Illustrative image, not evidence of a specific company's completed work. Subject: A single mine maintenance technician kneeling beside a thick black trailing power cable placed on rubber supports on a workshop floor. Isolated de-energized cable, a realistic industrial plug/coupler connected at its end, unplugged from supply, protective cap beside it. He visually checks the intact jacket and coupling with gloved hands. Cable reel in soft background, restrained workshop daylight, ordinary unposed maintenance scene. No sparks or cutting a live cable.",
+      "transparent_background": false,
+      "replaces": [
+        {
+          "subservice": "Cableados mineros",
+          "image": "cableado.jpg",
+          "alt": "Cableado y componentes de una máquina industrial"
+        }
+      ],
+      "previousGenerations": [
+        {
+          "date": "2026-12-02",
+          "prompt": "Use case: photorealistic-natural. Asset: a single landscape 3:2 commercial illustration for an industrial services website in Peru. Photorealistic professional industrial photography, natural light, believable materials, realistic proportions, practical safe working conditions. Frame the essential subject in the center with margins so a centered 16:9 crop keeps the activity visible. Workers, if present, wear appropriate hard hats, safety glasses, protective clothing and boots; electrical tasks are performed on isolated de-energized equipment, no arcs or exposed live work. No company logos, brand names, promotional text, captions, watermark, fake certification badges or collages. This is an illustrative scene, not documentary evidence of a company's projects. Subject: two qualified maintenance technicians inspecting a thick heavy-duty black rubber mining trailing power cable and its industrial coupler on a cable support stand at an outdoor mining maintenance area. Cable reels in the background, de-energized isolated cable ends with protected conductors, intact work gloves and appropriate PPE. Main focus is maintenance and inspection of the substantial mining electrical cable, not a machine engine, vehicle or overhead power line."
+        }
+      ],
+      "generatedOn": "2026-12-07",
+      "sha256": "695c1861e9074c3edfafc4d926cd2886bdf5275f96d1d8df1b6d77f3a44a6f2a"
+    },
+    {
+      "categoryId": "operations",
+      "subservices": [
+        "Trabajos variados y otros"
+      ],
+      "asset": "src/assets/references/trabajos-varios-generada.png",
+      "alt": "Personal de mantenimiento realizando ajustes en instalaciones industriales",
+      "reason": "La foto de planos corresponde a ingeniería, no a trabajos complementarios de campo.",
+      "prompt": "Use case: photorealistic-natural. Create one authentic-looking editorial industrial photograph, landscape 3:2, for a Peruvian industrial services website. Observational working-site photography, restrained natural colors, ordinary overcast daylight or available workshop light, slight photographic grain, believable scale and perspective. The place must feel used: modest scuffs, dust, uneven surfaces and practical installations, without neglect or unsafe conditions. Avoid polished catalog perfection, CGI, plastic skin, HDR, golden cinematic lighting, excessive sharpness, symmetrical staging, smiling models or cloned objects. If people are necessary use a single technician seen naturally from side or back with plausible anatomy, proper helmet, glasses, gloves and boots. Center the key subject for a 16:9 crop. No logos, slogans, watermarks, legible labels, company branding or fabricated certifications. No collage. Illustrative image, not evidence of a specific company's completed work. Subject: A maintenance technician seen from three-quarter back tightening an ordinary steel gate hinge with a hand wrench in an industrial service yard. Small toolbox sits on the ground nearby, real slightly worn grey gate and concrete. Gloved hands partly obscured by hinge, plausible small repair, natural candid framing and ordinary daylight. No spotless showroom.",
+      "transparent_background": false,
+      "replaces": [
+        {
+          "subservice": "Trabajos variados y otros",
+          "image": "ingenieria.jpg",
+          "alt": "Planos y herramientas de dibujo técnico"
+        }
+      ],
+      "previousGenerations": [
+        {
+          "date": "2026-12-02",
+          "prompt": "Use case: photorealistic-natural. Asset: a single landscape 3:2 commercial illustration for an industrial services website in Peru. Photorealistic professional industrial photography, natural light, believable materials, realistic proportions, practical safe working conditions. Frame the essential subject in the center with margins so a centered 16:9 crop keeps the activity visible. Workers, if present, wear appropriate hard hats, safety glasses, protective clothing and boots; electrical tasks are performed on isolated de-energized equipment, no arcs or exposed live work. No company logos, brand names, promotional text, captions, watermark, fake certification badges or collages. This is an illustrative scene, not documentary evidence of a company's projects. Subject: a small maintenance crew doing ordinary facility support work in a tidy industrial service area: one technician adjusts the hinge of a steel access gate using a hand tool while another prepares basic tools on a small workbench. Clearly depict practical miscellaneous maintenance work, no drafting plans, no computer office, no welding. Natural candid professional scene."
+        }
+      ],
+      "generatedOn": "2026-12-07",
+      "sha256": "a47b79605c2e7b22bfe6ef4cd9e82a6b2ece619166ebbc22e1cc60bf9f1a13bc"
+    },
+    {
+      "categoryId": "operations",
+      "subservices": [
+        "Obras civiles menores"
+      ],
+      "asset": "src/assets/references/obras-civiles-menores-generada.png",
+      "alt": "Construcción de una vereda, un canal de drenaje y un cerco perimétrico",
+      "reason": "La obra de gran escala anterior no muestra cercos, veredas ni drenaje menor.",
+      "prompt": "Use case: photorealistic-natural. Create one authentic-looking editorial industrial photograph, landscape 3:2, for a Peruvian industrial services website. Observational working-site photography, restrained natural colors, ordinary overcast daylight or available workshop light, slight photographic grain, believable scale and perspective. The place must feel used: modest scuffs, dust, uneven surfaces and practical installations, without neglect or unsafe conditions. Avoid polished catalog perfection, CGI, plastic skin, HDR, golden cinematic lighting, excessive sharpness, symmetrical staging, smiling models or cloned objects. If people are necessary use a single technician seen naturally from side or back with plausible anatomy, proper helmet, glasses, gloves and boots. Center the key subject for a 16:9 crop. No logos, slogans, watermarks, legible labels, company branding or fabricated certifications. No collage. Illustrative image, not evidence of a specific company's completed work. Subject: A modest industrial perimeter access path under construction: one worker from side finishing a short section of concrete sidewalk with a float, an adjacent narrow concrete drainage channel and wire perimeter fence. Small-scale work, low formwork, bucket and wheelbarrow, ground-level candid documentary view, grey overcast daylight. Clearly a minor civil job rather than a skyscraper construction site.",
+      "transparent_background": false,
+      "replaces": [
+        {
+          "subservice": "Obras civiles menores",
+          "image": "construccion.jpg",
+          "alt": "Obra civil en ejecución"
+        }
+      ],
+      "previousGenerations": [
+        {
+          "date": "2026-12-02",
+          "prompt": "Use case: photorealistic-natural. Asset: a single landscape 3:2 commercial illustration for an industrial services website in Peru. Photorealistic professional industrial photography, natural light, believable materials, realistic proportions, practical safe working conditions. Frame the essential subject in the center with margins so a centered 16:9 crop keeps the activity visible. Workers, if present, wear appropriate hard hats, safety glasses, protective clothing and boots; electrical tasks are performed on isolated de-energized equipment, no arcs or exposed live work. No company logos, brand names, promotional text, captions, watermark, fake certification badges or collages. This is an illustrative scene, not documentary evidence of a company's projects. Subject: modest civil works beside an industrial site boundary: a newly formed concrete pedestrian sidewalk, a shallow concrete drainage channel running alongside it, and a simple perimeter fence. One construction worker uses a trowel to finish the sidewalk edge, with small formwork and a wheelbarrow nearby. Eye-level view, small-scale works, no tower crane, no high-rise building and no massive construction project."
+        }
+      ],
+      "generatedOn": "2026-12-07",
+      "sha256": "510c54bb72ba66a4bd23730a9fcb4e5b5d160e70a4b04cedf5fc2433734952bb"
+    },
+    {
+      "categoryId": "operations",
+      "subservices": [
+        "Techos parabólicos"
+      ],
+      "asset": "src/assets/references/techos-parabolicos-generada.png",
+      "alt": "Techo parabólico de planchas metálicas curvas sobre una estructura de acero",
+      "reason": "La nave de la foto anterior tiene un techo plano de concreto.",
+      "prompt": "Use case: photorealistic-natural. Create one authentic-looking editorial industrial photograph, landscape 3:2, for a Peruvian industrial services website. Observational working-site photography, restrained natural colors, ordinary overcast daylight or available workshop light, slight photographic grain, believable scale and perspective. The place must feel used: modest scuffs, dust, uneven surfaces and practical installations, without neglect or unsafe conditions. Avoid polished catalog perfection, CGI, plastic skin, HDR, golden cinematic lighting, excessive sharpness, symmetrical staging, smiling models or cloned objects. If people are necessary use a single technician seen naturally from side or back with plausible anatomy, proper helmet, glasses, gloves and boots. Center the key subject for a 16:9 crop. No logos, slogans, watermarks, legible labels, company branding or fabricated certifications. No collage. Illustrative image, not evidence of a specific company's completed work. Subject: A completed practical barrel-vault corrugated galvanized metal roof over an industrial storage yard, genuinely curved roof outline on a modest steel support structure and concrete footings. Oblique medium-wide exterior view, overcast daylight, realistic overlapping sheet seams, subtle weathering and working yard below. No people, no perfectly mirrored architectural visualization or flat warehouse ceiling.",
+      "transparent_background": false,
+      "replaces": [
+        {
+          "subservice": "Techos parabólicos",
+          "image": "nave-industrial.jpg",
+          "alt": "Interior de una instalación industrial con luminarias"
+        }
+      ],
+      "previousGenerations": [
+        {
+          "date": "2026-12-02",
+          "prompt": "Use case: photorealistic-natural. Asset: a single landscape 3:2 commercial illustration for an industrial services website in Peru. Photorealistic professional industrial photography, natural light, believable materials, realistic proportions, practical safe working conditions. Frame the essential subject in the center with margins so a centered 16:9 crop keeps the activity visible. Workers, if present, wear appropriate hard hats, safety glasses, protective clothing and boots; electrical tasks are performed on isolated de-energized equipment, no arcs or exposed live work. No company logos, brand names, promotional text, captions, watermark, fake certification badges or collages. This is an illustrative scene, not documentary evidence of a company's projects. Subject: a completed practical industrial shelter with a clearly curved barrel-vault/parabolic roof made of corrugated galvanized metal sheets over arched steel ribs. Three-quarter exterior view from ground level, one open end revealing the curved ribs and steel columns. Simple mining service yard surroundings, natural daylight. The continuous semicircular curved roof silhouette must be unmistakable. No flat concrete slab, no pitched gable roof, no fabric tent."
+        }
+      ],
+      "generatedOn": "2026-12-07",
+      "sha256": "be41f4115aeab0d188e791e82c6f148e2e3fc81a8d0c439c58b55a17492ce9d5"
+    },
+    {
+      "categoryId": "operations",
+      "subservices": [
+        "Control de polvo"
+      ],
+      "asset": "src/assets/references/control-polvo-generada.png",
+      "alt": "Camión cisterna regando una vía minera para controlar el polvo",
+      "reason": "La vista aérea de minería no muestra la actividad de riego de vías.",
+      "prompt": "Use case: photorealistic-natural. Create one authentic-looking editorial industrial photograph, landscape 3:2, for a Peruvian industrial services website. Observational working-site photography, restrained natural colors, ordinary overcast daylight or available workshop light, slight photographic grain, believable scale and perspective. The place must feel used: modest scuffs, dust, uneven surfaces and practical installations, without neglect or unsafe conditions. Avoid polished catalog perfection, CGI, plastic skin, HDR, golden cinematic lighting, excessive sharpness, symmetrical staging, smiling models or cloned objects. If people are necessary use a single technician seen naturally from side or back with plausible anatomy, proper helmet, glasses, gloves and boots. Center the key subject for a 16:9 crop. No logos, slogans, watermarks, legible labels, company branding or fabricated certifications. No collage. Illustrative image, not evidence of a specific company's completed work. Subject: A white water tanker truck driving slowly away along an unpaved mine service road in dry Peruvian highland terrain. Rear three-quarter view from safe distance, realistic rear spray bar releasing a low fan of water onto the road, visibly darkened wet strip behind truck. Ordinary cloudy daylight, dusty truck tires and utilitarian tank, modest rock slope. No dramatic postcard mountains, no giant fantasy plumbing.",
+      "transparent_background": false,
+      "replaces": [
+        {
+          "subservice": "Control de polvo",
+          "image": "mineria.jpg",
+          "alt": "Vista aérea de una operación minera"
+        }
+      ],
+      "previousGenerations": [
+        {
+          "date": "2026-12-02",
+          "prompt": "Use case: photorealistic-natural. Asset: a single landscape 3:2 commercial illustration for an industrial services website in Peru. Photorealistic professional industrial photography, natural light, believable materials, realistic proportions, practical safe working conditions. Frame the essential subject in the center with margins so a centered 16:9 crop keeps the activity visible. Workers, if present, wear appropriate hard hats, safety glasses, protective clothing and boots; electrical tasks are performed on isolated de-energized equipment, no arcs or exposed live work. No company logos, brand names, promotional text, captions, watermark, fake certification badges or collages. This is an illustrative scene, not documentary evidence of a company's projects. Subject: a water tanker truck driving slowly along an unpaved mining access road and visibly spraying a broad controlled fan of water from its rear spray bar onto the road surface. Show the wet dark strip of road directly behind the truck and a light haze of dust farther away. Side-rear three-quarter view so the tanker, spray jets and wet surface are simultaneously clear. Distant Andean open-pit landscape, safe empty road, no people in the vehicle path. No fire engine, no irrigation of a garden."
+        }
+      ],
+      "generatedOn": "2026-12-07",
+      "sha256": "4fce25e5746edcbe00dc88c337d61a4e808709709440a8dfcbc63af16fa5d993"
+    },
+    {
+      "categoryId": "operations",
+      "subservices": [
+        "Soporte con pañoles"
+      ],
+      "asset": "src/assets/references/soporte-panoles-generada.png",
+      "alt": "Encargado organizando un juego de herramientas en un pañol industrial",
+      "reason": "Las cajas de un almacén no identifican la entrega y organización de herramientas en un pañol.",
+      "prompt": "Use case: photorealistic-natural. Create one authentic-looking editorial industrial photograph, landscape 3:2, for a Peruvian industrial services website. Observational working-site photography, restrained natural colors, ordinary overcast daylight or available workshop light, slight photographic grain, believable scale and perspective. The place must feel used: modest scuffs, dust, uneven surfaces and practical installations, without neglect or unsafe conditions. Avoid polished catalog perfection, CGI, plastic skin, HDR, golden cinematic lighting, excessive sharpness, symmetrical staging, smiling models or cloned objects. If people are necessary use a single technician seen naturally from side or back with plausible anatomy, proper helmet, glasses, gloves and boots. Center the key subject for a 16:9 crop. No logos, slogans, watermarks, legible labels, company branding or fabricated certifications. No collage. Illustrative image, not evidence of a specific company's completed work. Subject: An ordinary small industrial tool crib photographed diagonally through a service counter. One custodian seen mostly from the side arranging a used socket wrench kit on the counter, naturally focused on work. Wall has a plausible mixed selection of hanging spanners and pliers, shelves contain toolboxes. Neutral available interior light, working surfaces have light scuffs, avoid impossible repetitive perfectly aligned tools, no posed handshake, no hand-to-hand interaction.",
+      "transparent_background": false,
+      "replaces": [
+        {
+          "subservice": "Soporte con pañoles",
+          "image": "almacen.jpg",
+          "alt": "Estanterías y suministros en un almacén"
+        }
+      ],
+      "previousGenerations": [
+        {
+          "date": "2026-12-02",
+          "prompt": "Use case: photorealistic-natural. Asset: a single landscape 3:2 commercial illustration for an industrial services website in Peru. Photorealistic professional industrial photography, natural light, believable materials, realistic proportions, practical safe working conditions. Frame the essential subject in the center with margins so a centered 16:9 crop keeps the activity visible. Workers, if present, wear appropriate hard hats, safety glasses, protective clothing and boots; electrical tasks are performed on isolated de-energized equipment, no arcs or exposed live work. No company logos, brand names, promotional text, captions, watermark, fake certification badges or collages. This is an illustrative scene, not documentary evidence of a company's projects. Subject: an organized industrial tool crib (pañol de herramientas): a tool custodian behind a service counter hands a torque wrench to a maintenance technician. Behind the counter, clearly visible shadow boards with neatly arranged wrenches and hand tools, shelves holding tool cases and PPE. Good lighting, practical workshop setting, no stacks of shipping cartons dominating the scene, no retail store, no readable paperwork."
+        }
+      ],
+      "generatedOn": "2026-12-07",
+      "sha256": "5c253b90e57856182a93800e9976102bebac2c06c74cced7fa818d5863cc5a3a"
+    },
+    {
+      "categoryId": "operations",
+      "subservices": [
+        "Soporte con vigías"
+      ],
+      "asset": "src/assets/references/soporte-vigias-generada.png",
+      "alt": "Vigía con chaleco reflectivo y radio coordinando el paso en una vía de trabajo",
+      "reason": "La señal de la foto anterior no muestra a una persona realizando labores de vigía.",
+      "prompt": "Use case: photorealistic-natural. Create one authentic-looking editorial industrial photograph, landscape 3:2, for a Peruvian industrial services website. Observational working-site photography, restrained natural colors, ordinary overcast daylight or available workshop light, slight photographic grain, believable scale and perspective. The place must feel used: modest scuffs, dust, uneven surfaces and practical installations, without neglect or unsafe conditions. Avoid polished catalog perfection, CGI, plastic skin, HDR, golden cinematic lighting, excessive sharpness, symmetrical staging, smiling models or cloned objects. If people are necessary use a single technician seen naturally from side or back with plausible anatomy, proper helmet, glasses, gloves and boots. Center the key subject for a 16:9 crop. No logos, slogans, watermarks, legible labels, company branding or fabricated certifications. No collage. Illustrative image, not evidence of a specific company's completed work. Subject: A single worksite traffic spotter seen in side profile at the protected edge of a gravel industrial access road. He wears proper helmet, hi-vis vest and work clothing, holding a radio naturally at his chest. An ordinary red stop paddle rests in his other hand, safety cones separate him from roadway. One white mine-equipped pickup waits well behind him in background. Overcast daylight, realistic modest mining access yard. No person standing in traffic, no logos or legible text.",
+      "transparent_background": false,
+      "replaces": [
+        {
+          "subservice": "Soporte con vigías",
+          "image": "senalizacion.jpg",
+          "alt": "Conos y señalización de seguridad en una zona de trabajo"
+        }
+      ],
+      "previousGenerations": [
+        {
+          "date": "2026-12-02",
+          "prompt": "Use case: photorealistic-natural. Asset: a single landscape 3:2 commercial illustration for an industrial services website in Peru. Photorealistic professional industrial photography, natural light, believable materials, realistic proportions, practical safe working conditions. Frame the essential subject in the center with margins so a centered 16:9 crop keeps the activity visible. Workers, if present, wear appropriate hard hats, safety glasses, protective clothing and boots; electrical tasks are performed on isolated de-energized equipment, no arcs or exposed live work. No company logos, brand names, promotional text, captions, watermark, fake certification badges or collages. This is an illustrative scene, not documentary evidence of a company's projects. Subject: a trained traffic spotter (vigía) in high-visibility reflective vest, hard hat, safety glasses and boots, standing safely behind a cone-delimited refuge beside a mine access road. The spotter holds a handheld radio and a plain red circular stop paddle. A white service pickup is stopped at a safe distance in the background. Show active coordination by the human spotter; no readable signs or text, no person standing in the path of moving machinery."
+        }
+      ],
+      "generatedOn": "2026-12-07",
+      "sha256": "d450ee7d10b1508df5c18370e6df24006a4b358c46931aa6a30bfd885b310694"
+    },
+    {
+      "categoryId": "construction",
+      "subservices": [
+        "Módulos de albergue tipo iglú"
+      ],
+      "asset": "src/assets/references/modulos-albergue-generada.png",
+      "alt": "Módulos prefabricados de albergue con cubierta semicilíndrica tipo iglú en un campamento",
+      "reason": "La obra con grúa no muestra módulos de albergue tipo iglú.",
+      "prompt": "Use case: photorealistic-natural. Create one authentic-looking editorial industrial photograph, landscape 3:2, for a Peruvian industrial services website. Observational working-site photography, restrained natural colors, ordinary overcast daylight or available workshop light, slight photographic grain, believable scale and perspective. The place must feel used: modest scuffs, dust, uneven surfaces and practical installations, without neglect or unsafe conditions. Avoid polished catalog perfection, CGI, plastic skin, HDR, golden cinematic lighting, excessive sharpness, symmetrical staging, smiling models or cloned objects. If people are necessary use a single technician seen naturally from side or back with plausible anatomy, proper helmet, glasses, gloves and boots. Center the key subject for a 16:9 crop. No logos, slogans, watermarks, legible labels, company branding or fabricated certifications. No collage. Illustrative image, not evidence of a specific company's completed work. Subject: Two ordinary prefabricated workers' accommodation modules of elongated half-cylinder barrel shape, known as industrial igloo shelters. White slightly weathered curved corrugated roofs and vertical end walls with normal rectangular doors and windows, small gravel camp on a subdued Peruvian plateau. Real visible sheet joints and simple concrete foundations, practical utility fittings. Candid daytime site photograph, no people. Not ice igloos, luxury glamping domes or geodesic tourist tents.",
+      "transparent_background": false,
+      "replaces": [
+        {
+          "subservice": "Módulos de albergue tipo iglú",
+          "image": "construccion.jpg",
+          "alt": "Obra civil en ejecución"
+        }
+      ],
+      "previousGenerations": [
+        {
+          "date": "2026-12-02",
+          "prompt": "Use case: photorealistic-natural. Asset: a single landscape 3:2 commercial illustration for an industrial services website in Peru. Photorealistic professional industrial photography, natural light, believable materials, realistic proportions, practical safe working conditions. Frame the essential subject in the center with margins so a centered 16:9 crop keeps the activity visible. Workers, if present, wear appropriate hard hats, safety glasses, protective clothing and boots; electrical tasks are performed on isolated de-energized equipment, no arcs or exposed live work. No company logos, brand names, promotional text, captions, watermark, fake certification badges or collages. This is an illustrative scene, not documentary evidence of a company's projects. Subject: a small orderly Andean work camp of practical prefabricated accommodation shelters known as módulos de albergue tipo iglú: elongated half-cylinder/barrel-vault insulated modular buildings with arched light-colored metal roofs continuing down toward the sides, flat end walls, normal rectangular entrance doors and small windows, set on simple concrete pads. Show two complete modules clearly from a three-quarter exterior angle, with a simple pedestrian path. These are industrial worker accommodations, not snow or ice igloos, not tourist geodesic domes, not camping fabric tents and not stacked shipping containers."
+        }
+      ],
+      "generatedOn": "2026-12-07",
+      "sha256": "bf40b3221a6d90c34db0fff4ab53fd3c789c80cf762e3c3dbcbde2bcad071169"
+    }
+  ],
+  "updatedOn": "2026-12-07",
+  "style": "Fotografía industrial de estilo documental, luz disponible, tonos naturales y materiales con desgaste moderado."
+}

@@ -61,8 +61,8 @@
       {
         "title": "Equipos mecánicos",
         "description": "Ingeniería, fabricación y montaje de equipos para transporte, elevación, almacenamiento y molienda.",
-        "image": "cableado.jpg",
-        "alt": "Componentes de un equipo mecánico industrial"
+        "image": "equipos-mecanicos-generada.png",
+        "alt": "Transportador de banda, tolva y estructura de equipos mecánicos industriales"
       }
     ]
   },
@@ -99,20 +99,20 @@
       {
         "title": "Obras eléctricas",
         "description": "Ejecución de obras y adecuaciones eléctricas según el alcance de cada proyecto.",
-        "image": "cableado.jpg",
-        "alt": "Cableado y componentes de una máquina industrial"
+        "image": "instalaciones-electricas-generada.png",
+        "alt": "Técnico revisando bandejas portacables y canalizaciones junto a un tablero industrial cerrado"
       },
       {
         "title": "Puesta a tierra",
         "description": "Diseño y mantenimiento de sistemas de puesta a tierra y sus componentes.",
-        "image": "excavaciones.jpg",
-        "alt": "Excavadora trabajando en una obra"
+        "image": "puesta-tierra-generada.png",
+        "alt": "Instalación de una varilla de puesta a tierra con conductor de cobre y caja de inspección"
       },
       {
         "title": "Instalaciones eléctricas industriales",
         "description": "Instalación de canalización de bandejas y tendido de cableado eléctrico industrial.",
-        "image": "cableado.jpg",
-        "alt": "Cableado y componentes de una máquina industrial"
+        "image": "instalaciones-electricas-generada.png",
+        "alt": "Técnico revisando bandejas portacables y canalizaciones junto a un tablero industrial cerrado"
       },
       {
         "title": "Tableros eléctricos",
@@ -123,8 +123,8 @@
       {
         "title": "Cableados mineros",
         "description": "Mantenimiento y reparación del cableado utilizado en operaciones mineras.",
-        "image": "cableado.jpg",
-        "alt": "Cableado y componentes de una máquina industrial"
+        "image": "cableados-mineros-generada.png",
+        "alt": "Técnico revisando un cable eléctrico minero desenergizado y su acople"
       },
       {
         "title": "Sistemas de iluminación",
@@ -165,8 +165,8 @@
       {
         "title": "Trabajos variados y otros",
         "description": "Atención de requerimientos complementarios según las necesidades y el alcance acordado con el cliente.",
-        "image": "ingenieria.jpg",
-        "alt": "Planos y herramientas de dibujo técnico"
+        "image": "trabajos-varios-generada.png",
+        "alt": "Personal de mantenimiento realizando ajustes en instalaciones industriales"
       },
       {
         "title": "Reparaciones menores",
@@ -177,8 +177,8 @@
       {
         "title": "Obras civiles menores",
         "description": "Construcción de cercos perimétricos, veredas y canales de drenaje.",
-        "image": "construccion.jpg",
-        "alt": "Obra civil en ejecución"
+        "image": "obras-civiles-menores-generada.png",
+        "alt": "Construcción de una vereda, un canal de drenaje y un cerco perimétrico"
       },
       {
         "title": "Pintura y acabados",
@@ -201,14 +201,14 @@
       {
         "title": "Techos parabólicos",
         "description": "Instalación de techos parabólicos para cubrir espacios e instalaciones.",
-        "image": "nave-industrial.jpg",
-        "alt": "Interior de una instalación industrial con luminarias"
+        "image": "techos-parabolicos-generada.png",
+        "alt": "Techo parabólico de planchas metálicas curvas sobre una estructura de acero"
       },
       {
         "title": "Control de polvo",
         "description": "Riego de vías para apoyar el control de polvo en las áreas de operación.",
-        "image": "mineria.jpg",
-        "alt": "Vista aérea de una operación minera"
+        "image": "control-polvo-generada.png",
+        "alt": "Camión cisterna regando una vía minera para controlar el polvo"
       },
       {
         "title": "Almacenes y suministros",
@@ -219,14 +219,14 @@
       {
         "title": "Soporte con pañoles",
         "description": "Apoyo en la organización y entrega de herramientas e insumos desde pañoles.",
-        "image": "almacen.jpg",
-        "alt": "Estanterías y suministros en un almacén"
+        "image": "soporte-panoles-generada.png",
+        "alt": "Encargado organizando un juego de herramientas en un pañol industrial"
       },
       {
         "title": "Soporte con vigías",
         "description": "Apoyo con vigías en las actividades y zonas que requiera la operación.",
-        "image": "senalizacion.jpg",
-        "alt": "Conos y señalización de seguridad en una zona de trabajo"
+        "image": "soporte-vigias-generada.png",
+        "alt": "Vigía con chaleco reflectivo y radio coordinando el paso en una vía de trabajo"
       }
     ]
   },
@@ -254,8 +254,8 @@
       {
         "title": "Módulos de albergue tipo iglú",
         "description": "Instalación de módulos de albergue tipo iglú según los requerimientos del proyecto.",
-        "image": "construccion.jpg",
-        "alt": "Obra civil en ejecución"
+        "image": "modulos-albergue-generada.png",
+        "alt": "Módulos prefabricados de albergue con cubierta semicilíndrica tipo iglú en un campamento"
       },
       {
         "title": "Trabajos de drywall",
