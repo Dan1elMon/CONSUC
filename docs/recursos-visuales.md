@@ -68,6 +68,21 @@ Por solicitud del usuario, se regeneraron las mismas 11 imágenes de servicios c
 
 Los archivos finales permanecen en las rutas de la tabla anterior. El manifiesto registra la fecha, el prompt final, su versión anterior y el SHA-256 de cada archivo. Estas imágenes siguen siendo generadas y no se atribuyen a proyectos, instalaciones o personal reales de CONSUC.
 
+## Ajustes de seis tarjetas · 7 de diciembre de 2026
+
+Por solicitud posterior del usuario, se crearon seis imágenes nuevas para Tableros eléctricos, Obras eléctricas, Sistemas de iluminación, Obras civiles menores, Soporte con pañoles y Trabajos de drywall. Esta revisión sustituye las asignaciones anteriores de esas seis tarjetas; Instalaciones eléctricas industriales conserva su imagen independiente. Los títulos, descripciones y el resto del catálogo no cambian.
+
+| Subservicio | Archivo en `src/assets/references/` |
+| --- | --- |
+| Tableros eléctricos | `tableros-electricos-generada.png` |
+| Obras eléctricas | `obras-electricas-generada.png` |
+| Sistemas de iluminación | `iluminacion-industrial-generada.png` |
+| Obras civiles menores | `obras-civiles-menores-alternativa.png` |
+| Soporte con pañoles | `soporte-panoles-modular.png` |
+| Trabajos de drywall | `drywall-instalacion-generada.png` |
+
+El pañol toma como referencia conceptual la imagen adjuntada por el usuario: un módulo con mostrador, estantes e insumos dentro de un taller. No se reproducen sus rótulos ni su composición exacta. Se mantienen los originales y las versiones anteriores. El registro vigente de estos seis ajustes, incluidos prompts, referencias, sustituciones y SHA-256, está en [imagenes-servicios-ajustes.json](imagenes-servicios-ajustes.json); el manifiesto previo se conserva como historial.
+
 ## Clientes · 22 de noviembre de 2026
 
 El usuario solicitó mostrar los logos de imgs/Clientes en este orden: Ferreyros, Unimaq, SNC-Lavalin, Mota-Engil, Marco, SINAR y FH Ingenieros, seguidos de «Entre otros». Esta solicitud sustituye la exclusión anterior de clientes. Los enlaces oficiales se registran en src/content/clients.json; Por solicitud posterior del usuario, SNC-Lavalin se muestra sin enlace ni acción al pulsar su tarjeta. La sección aparece antes de Contacto, con acceso desde el menú. No se crean fichas de proyectos ni se añaden acreditaciones. Avisar al usuario antes de hacer commits o push.

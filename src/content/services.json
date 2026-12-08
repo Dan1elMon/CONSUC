@@ -99,8 +99,8 @@
       {
         "title": "Obras eléctricas",
         "description": "Ejecución de obras y adecuaciones eléctricas según el alcance de cada proyecto.",
-        "image": "instalaciones-electricas-generada.png",
-        "alt": "Técnico revisando bandejas portacables y canalizaciones junto a un tablero industrial cerrado"
+        "image": "obras-electricas-generada.png",
+        "alt": "Ejecución de canalizaciones eléctricas exteriores en una instalación industrial"
       },
       {
         "title": "Puesta a tierra",
@@ -117,8 +117,8 @@
       {
         "title": "Tableros eléctricos",
         "description": "Instalación de tableros de fuerza, control y transferencia automática.",
-        "image": "electricidad.jpg",
-        "alt": "Revisión de un tablero eléctrico industrial"
+        "image": "tableros-electricos-generada.png",
+        "alt": "Tablero industrial de fuerza y control con protecciones, contactores y cableado organizado"
       },
       {
         "title": "Cableados mineros",
@@ -129,8 +129,8 @@
       {
         "title": "Sistemas de iluminación",
         "description": "Diseño y montaje de iluminación para interiores y exteriores.",
-        "image": "nave-industrial.jpg",
-        "alt": "Interior de una instalación industrial con luminarias"
+        "image": "iluminacion-industrial-generada.png",
+        "alt": "Sistema de iluminación LED en una nave industrial con luminarias de techo y exteriores"
       }
     ]
   },
@@ -177,8 +177,8 @@
       {
         "title": "Obras civiles menores",
         "description": "Construcción de cercos perimétricos, veredas y canales de drenaje.",
-        "image": "obras-civiles-menores-generada.png",
-        "alt": "Construcción de una vereda, un canal de drenaje y un cerco perimétrico"
+        "image": "obras-civiles-menores-alternativa.png",
+        "alt": "Construcción de un canal de drenaje y una vereda junto a un cerco perimétrico industrial"
       },
       {
         "title": "Pintura y acabados",
@@ -219,8 +219,8 @@
       {
         "title": "Soporte con pañoles",
         "description": "Apoyo en la organización y entrega de herramientas e insumos desde pañoles.",
-        "image": "soporte-panoles-generada.png",
-        "alt": "Encargado organizando un juego de herramientas en un pañol industrial"
+        "image": "soporte-panoles-modular.png",
+        "alt": "Pañol modular con ventanilla de atención, estantes de herramientas e insumos dentro de un taller"
       },
       {
         "title": "Soporte con vigías",
@@ -260,8 +260,8 @@
       {
         "title": "Trabajos de drywall",
         "description": "Instalación de divisiones y elementos de drywall para acondicionar ambientes.",
-        "image": "drywall.jpg",
-        "alt": "Instalación de placas de drywall en un ambiente interior"
+        "image": "drywall-instalacion-generada.png",
+        "alt": "Instalación de placas de drywall sobre perfiles metálicos para una división interior"
       },
       {
         "title": "Instalación de baldosas",

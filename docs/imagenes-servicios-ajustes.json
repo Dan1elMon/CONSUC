@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-07",
+  "tool": "image_gen.imagegen (built-in)",
+  "scope": [
+    "Trabajos eléctricos",
+    "Servicios misceláneos",
+    "Construcción y reparación"
+  ],
+  "usage": "Imágenes generadas para ilustrar servicios; no representan proyectos ni instalaciones reales de CONSUC.",
+  "images": [
+    {
+      "categoryId": "electrical",
+      "subservice": "Tableros eléctricos",
+      "asset": "src/assets/references/tableros-electricos-generada.png",
+      "alt": "Tablero industrial de fuerza y control con protecciones, contactores y cableado organizado",
+      "prompt": "Use case: photorealistic-natural. Generate one new landscape 3:2 editorial industrial photograph for a Peruvian services website, centered essential subject with room for a 16:9 crop. Natural subdued color, available daylight, credible workmanship, modest material wear and texture, believable human proportions. Candid site photography with an ordinary camera, not a glossy CGI render, not a staged showroom, no HDR, no exaggerated cinematic lighting. Any worker wears appropriate PPE and is seen naturally from the side or rear; avoid complex hand interactions. No brand logos, text overlays, watermarks or fake certifications. The image illustrates a type of service; it does not depict a real CONSUC project. Subject: A real industrial low-voltage power and control electrical cabinet with the outer door open, front three-quarter medium close view. Organized circuit breakers, contactors, DIN rails, cable ducts and neatly routed conductors, realistic copper grounding bar. Main subject the complete electrical panel assembly, not a worker using a meter. De-energized assembly in a workshop, inner protective barriers intact, no person touching bare terminals, no sparks, no fantasy maze of cables, no readable labels. Natural workshop light and realistic grey steel enclosure.",
+      "transparent_background": false,
+      "sha256": "8f4c0354aebdefdfe4d4fdfa4118140e629fb5f6fe1c918d8d6af498ec39cb8c",
+      "replaces": {
+        "image": "electricidad.jpg",
+        "alt": "Revisión de un tablero eléctrico industrial"
+      }
+    },
+    {
+      "categoryId": "electrical",
+      "subservice": "Obras eléctricas",
+      "asset": "src/assets/references/obras-electricas-generada.png",
+      "alt": "Ejecución de canalizaciones eléctricas exteriores en una instalación industrial",
+      "prompt": "Use case: photorealistic-natural. Generate one new landscape 3:2 editorial industrial photograph for a Peruvian services website, centered essential subject with room for a 16:9 crop. Natural subdued color, available daylight, credible workmanship, modest material wear and texture, believable human proportions. Candid site photography with an ordinary camera, not a glossy CGI render, not a staged showroom, no HDR, no exaggerated cinematic lighting. Any worker wears appropriate PPE and is seen naturally from the side or rear; avoid complex hand interactions. No brand logos, text overlays, watermarks or fake certifications. The image illustrates a type of service; it does not depict a real CONSUC project. Subject: Outdoor industrial electrical construction works at ground level: a clearly visible short excavated utility trench with a realistic group of orange protective electrical conduits entering a concrete electrical inspection chamber next to a utilitarian factory wall. One qualified worker kneeling safely outside the trench beside the conduit entry, securing the routing, seen from the side. Barricades and small work tools nearby. Broad contextual site shot, shallow trench with safe edges, all works de-energized. Focus on the civil and conduit installation work, NOT a wall cable tray or an electrical cabinet interior.",
+      "transparent_background": false,
+      "sha256": "20677f159a586fbafbfcac84ab00ee75d9ab0a8b08b93ac66d7018b0ae7ab32b",
+      "replaces": {
+        "image": "instalaciones-electricas-generada.png",
+        "alt": "Técnico revisando bandejas portacables y canalizaciones junto a un tablero industrial cerrado"
+      }
+    },
+    {
+      "categoryId": "electrical",
+      "subservice": "Sistemas de iluminación",
+      "asset": "src/assets/references/iluminacion-industrial-generada.png",
+      "alt": "Sistema de iluminación LED en una nave industrial con luminarias de techo y exteriores",
+      "prompt": "Use case: photorealistic-natural. Generate one new landscape 3:2 editorial industrial photograph for a Peruvian services website, centered essential subject with room for a 16:9 crop. Natural subdued color, available daylight, credible workmanship, modest material wear and texture, believable human proportions. Candid site photography with an ordinary camera, not a glossy CGI render, not a staged showroom, no HDR, no exaggerated cinematic lighting. Any worker wears appropriate PPE and is seen naturally from the side or rear; avoid complex hand interactions. No brand logos, text overlays, watermarks or fake certifications. The image illustrates a type of service; it does not depict a real CONSUC project. Subject: A functioning industrial lighting installation seen from just inside a workshop's open loading bay at late afternoon. Clearly visible modern LED high-bay luminaires suspended from steel roof trusses illuminate the working interior evenly; a modest LED wall floodlight outside the bay lights the entry apron. Natural exposure balances white light and muted dusk, realistic pools of light, no glaring starbursts, no decorative residential lighting. Medium wide view with both the overhead light fixtures and the illuminated floor clearly legible, modest equipment in background, no workers.",
+      "transparent_background": false,
+      "sha256": "d4ef5418310663c412ab4a877d37bab99129890b29f412599bb9a08dec0cb1b6",
+      "replaces": {
+        "image": "nave-industrial.jpg",
+        "alt": "Interior de una instalación industrial con luminarias"
+      }
+    },
+    {
+      "categoryId": "operations",
+      "subservice": "Obras civiles menores",
+      "asset": "src/assets/references/obras-civiles-menores-alternativa.png",
+      "alt": "Construcción de un canal de drenaje y una vereda junto a un cerco perimétrico industrial",
+      "prompt": "Use case: photorealistic-natural. Generate one new landscape 3:2 editorial industrial photograph for a Peruvian services website, centered essential subject with room for a 16:9 crop. Natural subdued color, available daylight, credible workmanship, modest material wear and texture, believable human proportions. Candid site photography with an ordinary camera, not a glossy CGI render, not a staged showroom, no HDR, no exaggerated cinematic lighting. Any worker wears appropriate PPE and is seen naturally from the side or rear; avoid complex hand interactions. No brand logos, text overlays, watermarks or fake certifications. The image illustrates a type of service; it does not depict a real CONSUC project. Subject: New documentary photograph of a minor civil construction site along an industrial perimeter. Make the foreground a freshly formed narrow rectangular concrete drainage channel with smooth inner walls and realistic metal grate segments ready beside it, a short sidewalk and simple perimeter fence extending behind. One worker in side view on firm ground fitting a removable grate panel without entering the channel. Small scale, low timber formwork, limited tools, concrete dust, ordinary overcast daylight. Focus on drain construction and perimeter works, NOT another close-up of a worker smoothing the exact same sidewalk scene, no large building crane.",
+      "transparent_background": false,
+      "sha256": "d86c47fd7af5e8b1e339c956f0d473305c600ad168f4feb00134de40b599dc48",
+      "replaces": {
+        "image": "obras-civiles-menores-generada.png",
+        "alt": "Construcción de una vereda, un canal de drenaje y un cerco perimétrico"
+      }
+    },
+    {
+      "categoryId": "operations",
+      "subservice": "Soporte con pañoles",
+      "asset": "src/assets/references/soporte-panoles-modular.png",
+      "alt": "Pañol modular con ventanilla de atención, estantes de herramientas e insumos dentro de un taller",
+      "prompt": "Use case: photorealistic-natural. Generate one new landscape 3:2 editorial industrial photograph for a Peruvian services website, centered essential subject with room for a 16:9 crop. Natural subdued color, available daylight, credible workmanship, modest material wear and texture, believable human proportions. Candid site photography with an ordinary camera, not a glossy CGI render, not a staged showroom, no HDR, no exaggerated cinematic lighting. Any worker wears appropriate PPE and is seen naturally from the side or rear; avoid complex hand interactions. No brand logos, text overlays, watermarks or fake certifications. The image illustrates a type of service; it does not depict a real CONSUC project. Subject: Use the attached reference ONLY for the concept of a modular tool crib inside a workshop. Create a completely new horizontal photographic composition: practical white prefabricated tool-crib booth within a working metal workshop, wide open roller-shutter service counter and a clear glazed side panel reveal orderly shelves holding red tool cases, parts bins, PPE and a few neatly coiled hoses. A working bench with ordinary metal parts sits just outside. Clearly show the booth, counter and organized supplies together so this reads as a pañol/industrial supply support facility rather than a lone toolbox or office. No people needed. Modest natural wear, believable reflections, ordinary daylight. Do not reproduce any overlaid text, product banners, typography, logo or the exact composition from the reference.",
+      "transparent_background": false,
+      "sha256": "4a84551ed49f7c04211e7c9201cc21d66e8f73f7bfdad96a624cecbd86f7b8a3",
+      "replaces": {
+        "image": "soporte-panoles-generada.png",
+        "alt": "Encargado organizando un juego de herramientas en un pañol industrial"
+      },
+      "reference": {
+        "source": "user_attachment",
+        "file": "codex-clipboard-db085dba-029e-4bce-94f6-5fa4c58a5c04.png",
+        "role": "Referencia visual de un pañol modular dentro de un taller; sin reproducir textos ni composición exacta."
+      }
+    },
+    {
+      "categoryId": "construction",
+      "subservice": "Trabajos de drywall",
+      "asset": "src/assets/references/drywall-instalacion-generada.png",
+      "alt": "Instalación de placas de drywall sobre perfiles metálicos para una división interior",
+      "prompt": "Use case: photorealistic-natural. Generate one new landscape 3:2 editorial industrial photograph for a Peruvian services website, centered essential subject with room for a 16:9 crop. Natural subdued color, available daylight, credible workmanship, modest material wear and texture, believable human proportions. Candid site photography with an ordinary camera, not a glossy CGI render, not a staged showroom, no HDR, no exaggerated cinematic lighting. Any worker wears appropriate PPE and is seen naturally from the side or rear; avoid complex hand interactions. No brand logos, text overlays, watermarks or fake certifications. The image illustrates a type of service; it does not depict a real CONSUC project. Subject: Interior construction photograph of a genuine drywall partition in progress, three-quarter view along a room divider. One side clearly exposes galvanized vertical metal studs and cross-bracing; adjacent sections are covered in pale plasterboard sheets with realistic screw rows and taped joints. One installer in side/back view fastening the edge of a sheet at chest level using a small cordless screw gun, hands partly hidden by the tool, feet firmly on floor, appropriate helmet, safety glasses and gloves. Natural window light, few cutoffs neatly stacked, moderate construction dust. Clear installation of drywall sheets on framing, NOT someone painting or plastering a blank finished wall.",
+      "transparent_background": false,
+      "sha256": "e5a3d211dcfcba11e390d0e70c44871419b82cd3536bef56de87a6bb37d3b1db",
+      "replaces": {
+        "image": "drywall.jpg",
+        "alt": "Instalación de placas de drywall en un ambiente interior"
+      }
+    }
+  ]
+}
