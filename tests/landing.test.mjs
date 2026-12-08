@@ -28,7 +28,7 @@ test('el carrusel conserva seis módulos ordenados, subservicios ilustrados y co
     assert.ok(html.includes(whatsappUrl(service.whatsappMessage)), `Falta el contacto de ${service.title}`);
     const article = html.split(`id="servicio-${service.slug}"`)[1]?.split('</article>')[0];
     assert.ok(article, service.title);
-    assert.equal([...article.matchAll(/<img\b/g)].length, service.subservices.length, service.title);
+    assert.equal([...article.matchAll(/<img\b/g)].length, service.subservices.length + (service.cover ? 1 : 0), service.title);
     for (const subservice of service.subservices) {
       assert.ok(article.includes(subservice.title), subservice.title);
       assert.ok(article.includes(subservice.description), subservice.title);
@@ -41,9 +41,9 @@ test('Transporte separa personal y carga y muestra camionetas en Soporte logíst
   const transport = services.find(service => service.id === 'logistics');
   assert.ok(transport);
   assert.deepEqual(transport.subservices.map(item => item.title), ['Transporte de personal', 'Transporte de carga', 'Soporte logístico', 'Servicio de almacenamiento']);
-  assert.equal(transport.subservices[0].image, 'bus-blanco.png');
+  assert.equal(transport.subservices[0].image, 'transporte-personal-cliente.jpg');
   assert.equal(transport.subservices[1].description, 'Traslado de materiales y carga según las necesidades del cliente.');
-  assert.equal(transport.subservices[2].image, 'hilux-minera-blanca.png');
+  assert.equal(transport.subservices[2].image, 'soporte-logistico-cliente.jpg');
   assert.equal(transport.subservices[2].description, 'Apoyo logístico para coordinar las necesidades de transporte y abastecimiento con vehículos homologados y acreditados.');
 });
 
@@ -131,4 +131,14 @@ test('favicon, recursos y regreso desde 404 respetan la ruta base', async () => 
     const expected = new URL(`${base}/`, process.env.PUBLIC_SITE_URL).href;
     assert.ok(html.includes(`rel="canonical" href="${expected}"`));
   }
+});
+
+
+test('el video de personal usa la ruta base, bucle, silencio y controles sin descargar antes de verse', async () => {
+  const video = html.match(/<video\b[^>]*>/)?.[0];
+  assert.ok(video);
+  assert.ok(video.includes(`data-src="${base}/media/transporte-personal.mp4"`));
+  for (const attribute of ['loop', 'muted', 'playsinline', 'controls', 'preload="none"']) assert.ok(video.includes(attribute), attribute);
+  assert.ok(!/\ssrc=/.test(video));
+  await access(new URL('../dist/media/transporte-personal.mp4', import.meta.url));
 });

@@ -86,3 +86,10 @@ El pañol toma como referencia conceptual la imagen adjuntada por el usuario: un
 ## Clientes · 22 de noviembre de 2026
 
 El usuario solicitó mostrar los logos de imgs/Clientes en este orden: Ferreyros, Unimaq, SNC-Lavalin, Mota-Engil, Marco, SINAR y FH Ingenieros, seguidos de «Entre otros». Esta solicitud sustituye la exclusión anterior de clientes. Los enlaces oficiales se registran en src/content/clients.json; Por solicitud posterior del usuario, SNC-Lavalin se muestra sin enlace ni acción al pulsar su tarjeta. La sección aparece antes de Contacto, con acceso desde el menú. No se crean fichas de proyectos ni se añaden acreditaciones. Avisar al usuario antes de hacer commits o push.
+
+
+## Material de Servicios entregado por el usuario · 8 de diciembre de 2026
+
+Se usan Mantenimiento.jpg como portada de Mantenimiento; Driwall.jpg, Pintura y acabados.JPG, trabajosVariados.jpg y Soporte logistico.jpg en sus tarjetas correspondientes. Se conservan los originales en imgs/Servicios y copias normalizadas en src/assets/references. Casco y saludmental quedan reservadas sin publicar por no existir tarjetas equivalentes.
+
+TransportePersonal.mp4 se publica como public/media/transporte-personal.mp4 (H.264, 720 × 1280, sin audio, faststart), conservando sus 9,24 segundos. Se reduce de 28,65 MB a 3,90 MB. Un fotograma sirve de respaldo. El video se carga y reproduce en bucle al entrar en pantalla, se pausa al salir o cambiar de pestaña, tiene controles y respeta movimiento reducido. Los textos comerciales se conservan.

@@ -64,7 +64,11 @@
         "image": "equipos-mecanicos-generada.png",
         "alt": "Transportador de banda, tolva y estructura de equipos mecánicos industriales"
       }
-    ]
+    ],
+    "cover": {
+      "image": "mantenimiento-cliente.jpg",
+      "alt": "Personal de CONSUC durante el mantenimiento de un local"
+    }
   },
   {
     "id": "electrical",
@@ -165,8 +169,8 @@
       {
         "title": "Trabajos variados y otros",
         "description": "Atención de requerimientos complementarios según las necesidades y el alcance acordado con el cliente.",
-        "image": "trabajos-varios-generada.png",
-        "alt": "Personal de mantenimiento realizando ajustes en instalaciones industriales"
+        "image": "trabajos-varios-cliente.jpg",
+        "alt": "Personal de CONSUC realizando una actividad de apoyo en campo"
       },
       {
         "title": "Reparaciones menores",
@@ -183,8 +187,8 @@
       {
         "title": "Pintura y acabados",
         "description": "Aplicación de pintura y trabajos de acabado en instalaciones.",
-        "image": "pintura.jpg",
-        "alt": "Trabajador aplicando pintura a una fachada"
+        "image": "pintura-cliente.jpg",
+        "alt": "Equipo de CONSUC en un ambiente con trabajos de pintura y acabados"
       },
       {
         "title": "Excavaciones y movimiento de tierras",
@@ -260,8 +264,8 @@
       {
         "title": "Trabajos de drywall",
         "description": "Instalación de divisiones y elementos de drywall para acondicionar ambientes.",
-        "image": "drywall-instalacion-generada.png",
-        "alt": "Instalación de placas de drywall sobre perfiles metálicos para una división interior"
+        "image": "drywall-cliente.jpg",
+        "alt": "Trabajo de acabado en una división interior de drywall"
       },
       {
         "title": "Instalación de baldosas",
@@ -301,8 +305,9 @@
       {
         "title": "Transporte de personal",
         "description": "Traslado de personal con unidades y conductores homologados.",
-        "image": "bus-blanco.png",
-        "alt": "Bus blanco para el transporte de personal"
+        "image": "transporte-personal-cliente.jpg",
+        "alt": "Buses blancos de CONSUC para transporte de personal",
+        "video": "media/transporte-personal.mp4"
       },
       {
         "title": "Transporte de carga",
@@ -313,8 +318,8 @@
       {
         "title": "Soporte logístico",
         "description": "Apoyo logístico para coordinar las necesidades de transporte y abastecimiento con vehículos homologados y acreditados.",
-        "image": "hilux-minera-blanca.png",
-        "alt": "Camioneta Toyota Hilux blanca equipada para minería"
+        "image": "soporte-logistico-cliente.jpg",
+        "alt": "Camionetas blancas de CONSUC para soporte logístico"
       },
       {
         "title": "Servicio de almacenamiento",

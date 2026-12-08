@@ -1,7 +1,8 @@
 ---
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
-import services from '../../content/services.json';
+import servicesData from '../../content/services.json';
+const services = servicesData.map(service => ({ ...service, subservices: service.subservices.map(item => ({ ...item, video: 'video' in item ? item.video : undefined })) }));
 import { whatsappUrl } from '../../lib/whatsapp.mjs';
 import Icon from '../ui/Icon.astro';
 import SectionTitle from '../ui/SectionTitle.astro';
@@ -32,9 +33,10 @@ const images = import.meta.glob<ImageMetadata>('../../assets/references/*.{jpg,p
             <div><p class="service-subtitle">{service.subtitle}</p><h3>{service.title}</h3><p class="service-module-summary">{service.summary}</p></div>
             <a class="button button-small" href={whatsappUrl(service.whatsappMessage)} target="_blank" rel="noopener noreferrer" aria-label={`Consultar por WhatsApp: ${service.title}`}><Icon name="chat" size={18} /> Consultar este servicio</a>
           </header>
+          {service.cover && <div class="service-cover"><Image src={images[`../../assets/references/${service.cover.image}`]} alt={service.cover.alt} widths={[800, 1200]} sizes="100vw" format="webp" loading="lazy" /></div>}
           <div class="subservices-grid" style={service.subservices.length === 2 ? '--service-columns: 2' : undefined}>
             {service.subservices.map(subservice => <div class="subservice-card">
-              <div class="subservice-photo"><Image src={images[`../../assets/references/${subservice.image}`]} alt={subservice.alt} widths={[480, 800]} sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw" format="webp" loading="lazy" /></div>
+              <div class:list={["subservice-photo", { "subservice-photo-video": subservice.video, "subservice-photo-logistics": subservice.title === "Soporte logístico" }]}><Image src={images[`../../assets/references/${subservice.image}`]} alt={subservice.alt} widths={[480, 800]} sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw" format="webp" loading="lazy" />{subservice.video && <video data-service-video data-src={`${import.meta.env.BASE_URL}${subservice.video}`} loop muted playsinline controls preload="none" aria-label={`Video: ${subservice.title}`} hidden></video>}</div>
               <div class="subservice-copy"><h4>{subservice.title}</h4><p>{subservice.description}</p></div>
             </div>)}
           </div>
@@ -46,6 +48,30 @@ const images = import.meta.glob<ImageMetadata>('../../assets/references/*.{jpg,p
 </section>
 
 <script>
+  const videoMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const videos = Array.from(document.querySelectorAll<HTMLVideoElement>('[data-service-video]'));
+  const visibleVideos = new Set<HTMLVideoElement>();
+  const videoObserver = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      const video = entry.target.querySelector<HTMLVideoElement>('[data-service-video]')!;
+      if (entry.isIntersecting) {
+        visibleVideos.add(video);
+        if (!video.src) { video.src = video.dataset.src!; video.muted = true; video.hidden = false; }
+        if (!videoMotion.matches && !document.hidden) void video.play().catch(() => {});
+      } else { visibleVideos.delete(video); video.pause(); }
+    }
+  }, { threshold: 0.25 });
+  videos.forEach(video => {
+    videoObserver.observe(video.parentElement!);
+    video.addEventListener('error', () => { video.hidden = true; });
+  });
+  document.addEventListener('visibilitychange', () => {
+    videos.forEach(video => {
+      if (document.hidden) video.pause();
+      else if (visibleVideos.has(video) && !videoMotion.matches) void video.play().catch(() => {});
+    });
+  });
+  videoMotion.addEventListener('change', () => { if (videoMotion.matches) videos.forEach(video => video.pause()); });
   const carousel = document.querySelector<HTMLElement>('.service-carousel');
   if (carousel) {
     const track = carousel.querySelector<HTMLElement>('.service-track')!;
@@ -145,6 +171,11 @@ const images = import.meta.glob<ImageMetadata>('../../assets/references/*.{jpg,p
   .service-module-heading > a { flex-shrink: 0; }
   .subservices-grid { display: grid; grid-template-columns: repeat(var(--service-columns, 3), minmax(0, 1fr)); gap: 20px; }
   .subservice-card { min-width: 0; background: #f4f6f8; border: 1px solid #e3e9ed; border-radius: 8px; overflow: hidden; }
+  .service-cover { margin-bottom: 28px; background: #e0e6eb; border-radius: 8px; overflow: hidden; }
+  .service-cover img { display: block; width: 100%; max-height: 500px; object-fit: contain; }
+  .subservice-photo video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #14202a; }
+  .subservice-photo-video { position: relative; }
+  .subservice-photo-logistics img { object-position: 50% 70%; }
   .subservice-photo { aspect-ratio: 16 / 9; overflow: hidden; background: #e0e6eb; }
   .subservice-photo img { width: 100%; height: 100%; object-fit: cover; }
   .subservice-copy { padding: 20px; }

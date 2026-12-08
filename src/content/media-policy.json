@@ -50,5 +50,23 @@
     "updatedOn": "2026-12-07",
     "style": "Fotografía industrial de estilo documental, luz disponible, tonos naturales y materiales con desgaste moderado.",
     "adjustmentsManifest": "docs/imagenes-servicios-ajustes.json"
+  },
+  "clientServiceMedia": {
+    "source": "user_request",
+    "confirmedOn": "2026-12-08",
+    "directory": "imgs/Servicios",
+    "publishedFiles": [
+      "Mantenimiento.jpg",
+      "Driwall.jpg",
+      "Pintura y acabados.JPG",
+      "trabajosVariados.jpg",
+      "Soporte logistico.jpg",
+      "TransportePersonal.mp4"
+    ],
+    "videoDerivative": "public/media/transporte-personal.mp4",
+    "reservedFiles": [
+      "casco.jpg",
+      "saludmental.jpg"
+    ]
   }
 }
