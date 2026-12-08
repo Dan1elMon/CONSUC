@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-08",
+  "tool": "image_gen.imagegen (built-in)",
+  "asset": "src/assets/references/baldosas-consuc-generada.png",
+  "reference": "imgs/Logos/LOGO CONSUC PNG.png",
+  "referenceRole": "Identidad de marca para el polo y el casco; no referencia de un proyecto real.",
+  "prompt": "Use case: photorealistic-natural. Generate a single new landscape 3:2 realistic documentary-style industrial service photograph, for the website card 'Instalación de baldosas' of CONSUC. The provided PNG is a BRAND REFERENCE ONLY, not an image to edit: faithfully reproduce the CONSUC mark, its orange helmet, dark blue letters/gear and green leaves, on both the worker's polo shirt and hard hat. Scene: one adult Peruvian construction worker kneeling on proper knee pads, carefully setting a large light-grey ceramic floor tile into a straight tiled grid with visible small spacers and a modest area of combed thin-set mortar in an unfinished room. Show an authentic tile installation, tools include a small rubber mallet and notched trowel placed neatly beside the work, gloved hands guide the tile with believable anatomy. He wears a clean light grey short-sleeve polo shirt with the CONSUC logo printed clearly on the upper left chest (viewer right), a white construction hard hat with the same CONSUC logo visibly centered on its front, safety glasses, work trousers and boots. Camera at modest elevated front three-quarter angle, so BOTH the chest logo and front helmet logo are legible while the tile installation is clearly visible. Realistic-sized branding integrated into fabric folds and helmet curvature; preserve the word CONSUC correctly, do not invent other company names. Natural soft window daylight, restrained colors, slightly used tools, plausible workmanship, no glossy CGI or plastic skin. Keep the worker, both logos and tile being set in the middle 70 percent of the image so a centered 16:9 website crop preserves them. No text overlays, captions, dates, watermarks, advertising banners, or certification badges. This is a generated illustration of a service, not documentary evidence of a real project.",
+  "alt": "Trabajador instalando baldosas con el logo de CONSUC en el polo y el casco",
+  "usage": "Ilustración generada de un servicio, sin atribución a un trabajo o trabajador real de CONSUC.",
+  "sha256": "0dfb4a55842328a474ff35c1b87eab63c8b27e6d24f6c4b630bdc7bcb7c1016a",
+  "replaces": {
+    "image": "baldosas.jpg",
+    "alt": "Colocación de baldosas en un piso"
+  }
+}

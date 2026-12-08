@@ -93,3 +93,13 @@ El usuario solicitó mostrar los logos de imgs/Clientes en este orden: Ferreyros
 Se usan Mantenimiento.jpg como portada de Mantenimiento; Driwall.jpg, Pintura y acabados.JPG, trabajosVariados.jpg y Soporte logistico.jpg en sus tarjetas correspondientes. Se conservan los originales en imgs/Servicios y copias normalizadas en src/assets/references. Casco y saludmental quedan reservadas sin publicar por no existir tarjetas equivalentes.
 
 TransportePersonal.mp4 se publica como public/media/transporte-personal.mp4 (H.264, 720 × 1280, sin audio, faststart), conservando sus 9,24 segundos. Se reduce de 28,65 MB a 3,90 MB. Un fotograma sirve de respaldo. El video se carga y reproduce en bucle al entrar en pantalla, se pausa al salir o cambiar de pestaña, tiene controles y respeta movimiento reducido. Los textos comerciales se conservan.
+
+
+## Baldosas con identidad CONSUC · 8 de diciembre de 2026
+
+Por solicitud del usuario, se sustituye únicamente la imagen de Instalación de baldosas por baldosas-consuc-generada.png, generada con image_gen.imagegen usando imgs/Logos/LOGO CONSUC PNG.png como referencia de marca. El trabajador lleva el logo en el polo y casco. Se conserva el texto comercial y el archivo anterior. La escena es generada y no documenta un proyecto ni trabajador real. Prompt, referencia y hash en [imagen-baldosas-consuc.json](imagen-baldosas-consuc.json).
+
+
+## Organización del catálogo · 8 de diciembre de 2026
+
+La categoría antes titulada Mantenimiento se renombra Fabricación y montaje. Mantiene sus imágenes de estructuras metálicas y equipos mecánicos. La foto mantenimiento-cliente.jpg se traslada de su portada a la nueva tarjeta Mantenimiento dentro de Servicios misceláneos, con la descripción exacta solicitada: «Servicio integral de mantenimientos y reparaciones según la necesidad del cliente». El catálogo conserva seis categorías y pasa a 31 subservicios. Los IDs y slugs técnicos permanecen para conservar anclas y contratos.

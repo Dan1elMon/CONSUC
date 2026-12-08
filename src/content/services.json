@@ -35,13 +35,13 @@
   {
     "id": "fabrication",
     "slug": "fabricacion-montaje-y-mantenimiento",
-    "title": "Mantenimiento",
+    "title": "Fabricación y montaje",
     "summary": "Ingeniería, fabricación y montaje de estructuras metálicas y equipos mecánicos según las necesidades de cada cliente.",
     "scope": [
       "Fabricación y montaje de estructuras livianas, medianas y pesadas en acero al carbono o inoxidable, según la norma AWS aplicable.",
       "Ingeniería, fabricación y montaje de equipos para transporte, elevación, almacenamiento y molienda."
     ],
-    "whatsappMessage": "Hola, necesito cotizar fabricación, montaje o mantenimiento de estructuras metálicas y equipos.",
+    "whatsappMessage": "Hola, necesito cotizar fabricación y montaje de estructuras metálicas y equipos.",
     "order": 2,
     "sourcePages": [
       2,
@@ -64,11 +64,7 @@
         "image": "equipos-mecanicos-generada.png",
         "alt": "Transportador de banda, tolva y estructura de equipos mecánicos industriales"
       }
-    ],
-    "cover": {
-      "image": "mantenimiento-cliente.jpg",
-      "alt": "Personal de CONSUC durante el mantenimiento de un local"
-    }
+    ]
   },
   {
     "id": "electrical",
@@ -144,6 +140,7 @@
     "title": "Servicios misceláneos",
     "summary": "Soluciones de apoyo, reparaciones y trabajos complementarios para las necesidades diarias de tu operación.",
     "scope": [
+      "Servicio integral de mantenimientos y reparaciones según la necesidad del cliente",
       "Atención de requerimientos complementarios según las necesidades y el alcance acordado con el cliente.",
       "Reparación de equipos y facilidades para atender necesidades puntuales de la operación.",
       "Construcción de cercos perimétricos, veredas y canales de drenaje.",
@@ -166,6 +163,12 @@
     "projectIds": [],
     "subtitle": "Servicios misceláneos",
     "subservices": [
+      {
+        "title": "Mantenimiento",
+        "description": "Servicio integral de mantenimientos y reparaciones según la necesidad del cliente",
+        "image": "mantenimiento-cliente.jpg",
+        "alt": "Personal de CONSUC durante el mantenimiento de un local"
+      },
       {
         "title": "Trabajos variados y otros",
         "description": "Atención de requerimientos complementarios según las necesidades y el alcance acordado con el cliente.",
@@ -270,8 +273,8 @@
       {
         "title": "Instalación de baldosas",
         "description": "Colocación de baldosas para pisos y superficies interiores.",
-        "image": "baldosas.jpg",
-        "alt": "Colocación de baldosas en un piso"
+        "image": "baldosas-consuc-generada.png",
+        "alt": "Trabajador instalando baldosas con el logo de CONSUC en el polo y el casco"
       },
       {
         "title": "Instalación de parquet",

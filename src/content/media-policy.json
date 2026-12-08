@@ -49,7 +49,8 @@
     "usage": "Sustitución selectiva de imágenes que no representan el subservicio. Ilustraciones generadas, sin atribución a proyectos reales de CONSUC.",
     "updatedOn": "2026-12-07",
     "style": "Fotografía industrial de estilo documental, luz disponible, tonos naturales y materiales con desgaste moderado.",
-    "adjustmentsManifest": "docs/imagenes-servicios-ajustes.json"
+    "adjustmentsManifest": "docs/imagenes-servicios-ajustes.json",
+    "brandedTileManifest": "docs/imagen-baldosas-consuc.json"
   },
   "clientServiceMedia": {
     "source": "user_request",

@@ -17,8 +17,8 @@ test('WhatsApp usa el contacto confirmado y conserva acentos y caracteres del me
 });
 
 test('el carrusel conserva seis módulos ordenados, subservicios ilustrados y consultas específicas', () => {
-  assert.deepEqual(services.map(service => service.title), ['Ingeniería', 'Mantenimiento', 'Trabajos eléctricos', 'Servicios misceláneos', 'Construcción y reparación', 'Transporte']);
-  assert.deepEqual(services.map(service => service.subservices.length), [2, 2, 7, 11, 4, 4]);
+  assert.deepEqual(services.map(service => service.title), ['Ingeniería', 'Fabricación y montaje', 'Trabajos eléctricos', 'Servicios misceláneos', 'Construcción y reparación', 'Transporte']);
+  assert.deepEqual(services.map(service => service.subservices.length), [2, 2, 7, 12, 4, 4]);
   assert.ok(html.includes('aria-roledescription="carrusel"'));
   assert.ok(html.includes('aria-label="Servicio anterior"'));
   assert.ok(html.includes('aria-label="Servicio siguiente"'));
@@ -28,7 +28,7 @@ test('el carrusel conserva seis módulos ordenados, subservicios ilustrados y co
     assert.ok(html.includes(whatsappUrl(service.whatsappMessage)), `Falta el contacto de ${service.title}`);
     const article = html.split(`id="servicio-${service.slug}"`)[1]?.split('</article>')[0];
     assert.ok(article, service.title);
-    assert.equal([...article.matchAll(/<img\b/g)].length, service.subservices.length + (service.cover ? 1 : 0), service.title);
+    assert.equal([...article.matchAll(/<img\b/g)].length, service.subservices.length, service.title);
     for (const subservice of service.subservices) {
       assert.ok(article.includes(subservice.title), subservice.title);
       assert.ok(article.includes(subservice.description), subservice.title);
@@ -141,4 +141,15 @@ test('el video de personal usa la ruta base, bucle, silencio y controles sin des
   for (const attribute of ['loop', 'muted', 'playsinline', 'controls', 'preload="none"']) assert.ok(video.includes(attribute), attribute);
   assert.ok(!/\ssrc=/.test(video));
   await access(new URL('../dist/media/transporte-personal.mp4', import.meta.url));
+});
+
+
+test('Mantenimiento pertenece a Misceláneos con la foto del local y su descripción solicitada', () => {
+  const fabrication = services.find(service => service.id === 'fabrication');
+  assert.equal(fabrication.title, 'Fabricación y montaje');
+  assert.ok(!fabrication.cover);
+  assert.ok(!fabrication.subservices.some(item => item.title === 'Mantenimiento'));
+  const maintenance = services.find(service => service.id === 'operations').subservices.find(item => item.title === 'Mantenimiento');
+  assert.equal(maintenance.description, 'Servicio integral de mantenimientos y reparaciones según la necesidad del cliente');
+  assert.equal(maintenance.image, 'mantenimiento-cliente.jpg');
 });
