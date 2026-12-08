@@ -8,7 +8,7 @@ Primera versión funcional para revisión local. Incluye Inicio, Nosotros, un ca
 
 WhatsApp confirmado: +51 989 522 797. El brochure no está en la web. Se usan logos corporativos de `imgs/Logos` y siete logos de clientes de `imgs/Clientes`, autorizados por el usuario el 22 de noviembre de 2026. No se publican acreditaciones no verificadas. Las fotos de referencia se muestran sin etiquetas por solicitud del usuario; su procedencia se registra en [Recursos visuales](docs/recursos-visuales.md).
 
-El código está en [Dan1elMon/CONSUC](https://github.com/Dan1elMon/CONSUC). Se incluye un workflow para compartir el avance mediante GitHub Pages; la primera publicación requiere activarlo como se indica abajo. El panel, la base de datos y los formularios quedan fuera del alcance.
+El código está en [Dan1elMon/CONSUC](https://github.com/Dan1elMon/CONSUC). Se incluye un workflow para compartir el avance mediante GitHub Pages; la primera publicación requiere activarlo como se indica abajo. La demo actual no incluye panel, base de datos ni formularios. La ampliación confirmada contempla un portal de clientes y un panel para Raya con dos módulos presupuestados por separado: administración de cotizaciones y gestión de textos, imágenes y servicios. El alcance se detalla en [Arquitectura](docs/arquitectura.md#ampliación-confirmada-panel-y-portal-de-clientes).
 
 ## Desarrollo local
 

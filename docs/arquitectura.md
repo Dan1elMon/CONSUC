@@ -149,6 +149,25 @@ Ya disponibles: guía visual, brochure original para consulta interna, catálogo
 
 Se puede comenzar la estructura y el diseño con los contactos confirmados y el material existente. Las fotos del cliente no bloquean el desarrollo. La variante de logo se elige dentro de `imgs/Logos` y se presenta en la propuesta visual. El brochure queda excluido de la web por instrucción explícita del usuario.
 
+## Ampliación confirmada: panel y portal de clientes
+
+La conversación comercial del 24 de noviembre de 2026 y la confirmación posterior del usuario incorporan estas funciones al alcance de la siguiente etapa. Son requisitos documentados; todavía no están implementados en la demo estática.
+
+Raya administrará un panel privado con acceso autenticado y permisos diferenciados. El panel reúne dos módulos funcionales que se presupuestarán por separado:
+
+| Módulo | Alcance |
+| --- | --- |
+| Administración de cotizaciones | Recibir solicitudes desde la web, revisar datos del cliente y su empresa/RUC, consultar el requerimiento y servicio, gestionar su estado y preparar y enviar la cotización al correo del cliente. Notificar a CONSUC cuando llegue una solicitud. |
+| Gestión de contenidos | Editar los textos de las secciones públicas, cargar y reemplazar imágenes y sus textos alternativos, y administrar títulos, descripciones, imágenes, alcance y orden de servicios y subservicios. Permitir revisar los cambios antes de publicarlos. |
+
+El portal de clientes contempla registro e inicio de sesión, identificación de empresa mediante RUC y envío de solicitudes de cotización. Cada cliente accederá únicamente a sus propias solicitudes. Se mantiene WhatsApp como canal complementario.
+
+Flujo comercial: registro del cliente → solicitud con RUC → notificación a CONSUC → revisión desde el panel → envío de la cotización por correo. El registro de una solicitud no implica que su correo ya se haya entregado. La gestión de pedidos confirmados y la aceptación de cotizaciones requieren definir un flujo adicional; por ahora se documentan solicitudes de cotización.
+
+El presupuesto distinguirá el trabajo de ambos módulos y la infraestructura compartida: autenticación, permisos, base de datos, almacenamiento de imágenes, envío de correo y alojamiento. Separar los costos recurrentes del desarrollo. Compartir acceso al panel no mezcla los permisos para editar contenido y gestionar información comercial. No se fijan importes ni se contratan servicios en esta etapa.
+
+GitHub Pages permanece como alojamiento de la demo estática. El portal y el panel requieren servicios de backend adicionales y una configuración de despliegue acorde. Esta ampliación no habilita cuentas ni rutas privadas en el sitio actual.
+
 ## Evolución posterior
 
 | Necesidad | Ampliación |

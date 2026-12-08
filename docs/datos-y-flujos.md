@@ -81,4 +81,17 @@ Acreditaciones: estado editorial y verificación independientes. Solo mostrar la
 
 ## Ampliaciones
 
+### Alcance confirmado del panel
+
+La conversación comercial del 24 de noviembre de 2026 y la confirmación del usuario establecen que Raya necesita administrar cotizaciones y editar textos, imágenes y servicios desde el panel. Se desarrollarán y presupuestarán como dos módulos distintos, con autenticación e infraestructura compartidas; esta confirmación no significa que las entidades ni los endpoints descritos en este documento ya estén implementados.
+
+- **Cotizaciones:** registro de clientes, identificación de empresa con RUC, creación de solicitudes, número de referencia y seguimiento de estado, notificación interna y envío de la respuesta comercial por correo. El acceso del cliente se limita a sus propias solicitudes. WhatsApp continúa disponible como canal complementario.
+- **Contenidos:** edición de textos de la web; carga y sustitución de imágenes con texto alternativo; edición de títulos, descripciones, alcance, imágenes y orden de servicios y subservicios; revisión antes de publicar.
+
+La empresa/RUC debe relacionarse con la cuenta y quedar registrada en la solicitud para conservar el contexto comercial. Detallar su validación y los campos del formulario al diseñar el portal. El contrato JSON actual sigue siendo una referencia de la etapa anterior y no representa por sí solo este flujo completo.
+
+Conservar separados los permisos comerciales y editoriales, aunque Raya pueda disponer de ambos. La publicación de contenido no puede exponer solicitudes, datos de clientes ni archivos comerciales. Distinguir las notificaciones internas del envío de una cotización al cliente y registrar el resultado de cada operación.
+
+El presupuesto debe separar administración de cotizaciones y gestión de contenidos, identificando una sola vez la infraestructura compartida y mostrando sus costos recurrentes. La gestión de pedidos confirmados queda pendiente de definir; no se considera equivalente a recibir solicitudes de cotización.
+
 La bolsa laboral necesita entidad Application y archivos CV privados independientes de Inquiry, roles y conservación específicos. El portal de clientes necesita Organization, Membership y ProjectAccess; comprobar pertenencia por cada recurso, archivo y descarga. No basta con compartir un enlace privado ni reutilizar el rol comercial como cliente.
